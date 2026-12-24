@@ -1,4 +1,4 @@
-# Payload Tunnel — SSH tunnel VPN for Android
+# Payload Tunnel — SSH tunnel VPN for Android.
 
 An Android app (Kotlin, minSdk 24, targetSdk 34) that tunnels all phone traffic through an SSH
 server, with HTTP payload injection and remote proxy support (similar to HTTP Custom).
